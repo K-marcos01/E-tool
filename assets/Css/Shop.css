@@ -1,0 +1,47 @@
+/* --- STYLES DES CARTES BOUTIQUES --- */
+
+/* Conteneur de la carte */
+.shop-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.shop-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    border-color: var(--brand-orange);
+}
+
+/* Image de la boutique */
+.shop-image-container {
+    height: 180px;
+    background-color: #f3f4f6;
+    overflow: hidden;
+    position: relative;
+}
+
+.shop-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.shop-card:hover .shop-image {
+    transform: scale(1.1);
+}
+
+/* Badge "Ouvert" */
+.status-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}

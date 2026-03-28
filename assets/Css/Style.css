@@ -1,0 +1,132 @@
+/* FEUILLE DE STYLE PERSONNALISÉE - MARKETPLACE Gère les polices, les couleurs de la marque et les animations */
+
+:root {
+    --brand-orange: #F97316; /* Orange principal vu dans la vidéo */
+    --brand-dark: #111827;   /* Noir bleuté pour la navigation/footer */
+    --brand-white: #ffffff;
+}
+
+/* Typographie Sans-Sérif */
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--brand-dark);
+    line-height: 1.5;
+}
+
+/* Utilitaires de couleurs */
+.text-brand-orange { color: var(--brand-orange); }
+.bg-brand-orange { background-color: var(--brand-orange); }
+.bg-brand-dark { background-color: var(--brand-dark); }
+
+/* Animation de survol pour les boutons et cartes */
+.hover-effect {
+    transition: all 0.3s ease-in-out;
+}
+
+.hover-effect:hover {
+    transform: translateY(-5px); /* Élévation au survol */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* Overlay pour l'image Hero */
+.hero-gradient {
+    background: linear-gradient(rgba(17, 24, 39, 0.7), rgba(17, 24, 39, 0.5));
+}
+
+/* Variables de thème si non définies */
+:root {
+    --brand-orange: #F97316;
+    --brand-dark: #111827;
+    --footer-border: #1f2937;
+}
+
+/* --- Styles du Header --- */
+.nav-sticky {
+    background-color: var(--brand-dark);
+    transition: all 0.3s ease;
+}
+
+.nav-link {
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+
+
+.nav-link:hover {
+    color: var(--brand-orange);
+}
+
+.logo-dot {
+    color: var(--brand-orange);
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+/* --- Styles du Footer --- */
+.main-footer {
+    background-color: var(--brand-dark);
+    color: #d1d5db; /* gray-300 */
+    border-top: 1px solid var(--footer-border);
+}
+
+.footer-title {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.footer-link {
+    transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+    color: var(--brand-orange);
+}
+
+.copyright-bar {
+    border-top: 1px solid var(--footer-border);
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    font-size: 0.75rem;
+}
+
+/* --- Styles Sidebar --- */
+#sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px; /* Cachée à gauche */
+    width: 300px;
+    height: 100%;
+    background-color: var(--brand-dark);
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 100;
+    box-shadow: 10px 0 15px -3px rgba(0, 0, 0, 0.3);
+}
+
+#sidebar.active {
+    left: 0; /* Affichée */
+}
+
+/* Overlay (fond sombre quand la sidebar est ouverte) */
+#sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 90;
+}
+
+#sidebar-overlay.active {
+    display: block;
+}
+
+/* Animation du bouton Burger */
+.burger-line {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px;
+    transition: 0.3s;
+}
